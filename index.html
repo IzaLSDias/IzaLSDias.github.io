@@ -175,6 +175,7 @@ dialog .mono:after{display:none}
   <button class="lang" id="langBtn" aria-label="Switch language">PT</button>
 </div></nav>
 
+<!-- ===== HERO (inicio): nome, badge Open to work, headline, descricao, botoes, numeros e imagens hero-1/2/3 em assets/ ===== -->
 <header class="hero"><div class="wrap">
   <div>
     <div class="mono" data-pt="Olá, eu sou a" data-en="Hello, I'm">Hello, I'm</div>
@@ -203,6 +204,7 @@ dialog .mono:after{display:none}
 </div></header>
 
 <main class="wrap">
+<!-- ===== WHY HIRE ME: os 3 cards de texto ===== -->
 <section id="why">
   <div class="mono" data-pt="Por que eu" data-en="Why hire me">Why hire me</div>
   <h2 data-pt="QA com olho de artista" data-en="QA with an artist's eye">QA with an artist's eye</h2>
@@ -212,6 +214,7 @@ dialog .mono:after{display:none}
     <div class="panel reveal"><h3 data-pt="Ponte arte ↔ código" data-en="Art ↔ code bridge">Art ↔ code bridge</h3><p class="note" data-pt="C# na Unity, Blender, Substance Painter e Unreal — a combinação que leva a tech art e acelera a conversa com devs." data-en="C# in Unity, Blender, Substance Painter and Unreal — the mix that leads to tech art and speeds up dev conversations.">C# in Unity, Blender, Substance Painter and Unreal — the mix that leads to tech art and speeds up dev conversations.</p></div>
   </div>
 </section>
+<!-- ===== SKILLS: pills de habilidades, ferramentas e idiomas ===== -->
 <section id="skills">
   <div class="mono">Skills &amp; tools</div>
   <h2 data-pt="O que eu faço" data-en="What I do">O que eu faço</h2>
@@ -235,6 +238,7 @@ dialog .mono:after{display:none}
     </div>
   </div>
 </section>
+<!-- ===== PROJETOS: os jogos vem do projects.js, nao edite aqui ===== -->
 <section id="projetos">
   <div class="mono" data-pt="Portfólio" data-en="Portfolio">Portfolio</div>
   <h2 data-pt="Projetos" data-en="Projects">Projetos</h2>
@@ -249,6 +253,7 @@ dialog .mono:after{display:none}
   <div class="grid" id="grid"></div>
   <p class="empty" id="empty" data-pt="Nenhum projeto com esse nome. Tenta outro termo." data-en="No project with that name. Try another term.">Nenhum projeto com esse nome. Tenta outro termo.</p>
 </section>
+<!-- ===== GAMES I HAVE TESTED: galeria automatica dos projetos com cats qa ===== -->
 <section id="qa">
   <div class="mono" data-pt="QA tester" data-en="QA tester">QA tester</div>
   <h2 data-pt="Jogos que testei" data-en="Games I've tested">Games I've tested</h2>
@@ -257,6 +262,7 @@ dialog .mono:after{display:none}
 </section>
 </main>
 
+<!-- ===== CONTATO (final da pagina) ===== -->
 <footer id="contato"><div class="wrap">
   <p class="big" data-pt="Vamos criar (e testar) algo juntos?" data-en="Let's build (and test) something together?">Vamos criar (e testar) algo juntos?</p>
   <div class="cta" style="justify-content:center">
@@ -272,6 +278,7 @@ dialog .mono:after{display:none}
 <script src="projects.js"></script>
 <script>
 /* projetos em projects.js */
+/* Ferramentas (pills da secao Skills): adicione/remova nomes entre aspas */
 var TOOLS=["GitHub","Unity","Unreal","Godot","Blender","Photoshop","Clip Studio Paint","Illustrator","Substance Painter","Trello","Jira","HacknPlan","Miro","ClickUp"];
 var lang="en",filter="all",query="";
 var grid=document.getElementById("grid");
