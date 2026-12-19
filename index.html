@@ -122,14 +122,6 @@ h2{font-family:var(--display);font-size:clamp(40px,5.4vw,60px);letter-spacing:.0
 .bar{grid-column:1/-1;height:9px;border-radius:99px;background:var(--panel2);border:1px solid var(--line);overflow:hidden}
 .bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--violet),var(--coral),var(--gold))}
 .level{color:var(--gold2);font-weight:800;font-size:13px}
-.kit{border:2px solid rgba(232,184,75,.3);border-radius:29px;background:linear-gradient(165deg,#261826,#1a101e);padding:36px;box-shadow:0 8px 0 rgba(0,0,0,.4)}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px;margin:8px 0 26px}
-.step{background:rgba(255,246,232,.035);border:2px solid rgba(232,184,75,.2);border-radius:21px;padding:20px}
-.step b.num{font-family:var(--display);color:#2a1703;background:linear-gradient(135deg,var(--gold2),var(--coral));font-size:17px;font-weight:700;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;border:2px solid #fff3da;box-shadow:0 4px 0 rgba(0,0,0,.4)}
-.step h4{margin:13px 0 7px;font-family:var(--display);font-size:21px;font-weight:700}
-.step p{margin:0;color:var(--mut);font-size:14px;line-height:1.65}
-code{font-family:var(--display);font-weight:700;background:rgba(155,123,255,.2);color:#e2d6ff;padding:1px 8px;border-radius:999px;font-size:.92em}
-pre{background:#120c14;border:2px solid var(--line);border-radius:19px;padding:18px;overflow:auto;font-family:ui-monospace,Menlo,monospace;font-size:12.5px;line-height:1.65;color:#e6d9c8;max-height:300px;white-space:pre-wrap}
 .note{color:var(--mut);font-size:14.5px;line-height:1.72}
 footer{padding:84px 0 48px;text-align:center;border-top:2px solid rgba(232,184,75,.2);margin-top:68px;position:relative;z-index:2}
 footer .big{font-family:var(--display);font-size:clamp(34px,5.2vw,54px);font-weight:700;text-transform:uppercase;line-height:1.12;margin:0 0 10px}
@@ -152,7 +144,7 @@ dialog .mono:after{display:none}
  .hero{padding:48px 0 46px}.hero .wrap{grid-template-columns:1fr;gap:46px}
  h1{text-shadow:4px 4px 0 rgba(155,123,255,.35)}
  .cols{grid-template-columns:1fr}
- nav .links a[href="#skills"],nav .links a[href="#github"],nav .links a[href="#contato"]{display:none}
+ nav .links a[href="#skills"],nav .links a[href="#contato"]{display:none}
  nav .wrap{gap:8px;padding-top:10px;padding-bottom:10px}
  .logo{font-size:19px}
  nav .links{flex-wrap:nowrap}
@@ -166,7 +158,6 @@ dialog .mono:after{display:none}
  .qatile:nth-child(8n+5){grid-column:span 2}
  .qatile h3{font-size:13.5px}.qatile:nth-child(8n+1) h3{font-size:20px}.qatile .qrole{font-size:8px;padding:2px 6px}
  .qatile .qcap{padding:8px 9px}
- .kit{padding:24px 18px}
  .panel{padding:24px 20px 20px}
 }
 </style>
@@ -178,7 +169,6 @@ dialog .mono:after{display:none}
     <a href="#skills">Skills</a>
     <a href="#projetos" data-pt="Projetos" data-en="Projects">Projetos</a>
     <a href="#qa">QA Tester</a>
-    <a href="#github" data-pt="Publicar no GitHub" data-en="Publish on GitHub">Publicar no GitHub</a>
     <a href="#contato" data-pt="Contato" data-en="Contact">Contato</a>
   </div>
   <button class="lang" id="langBtn" aria-label="Switch language">PT</button>
@@ -264,26 +254,6 @@ dialog .mono:after{display:none}
   <h2 data-pt="Jogos que testei" data-en="Games I've tested">Games I've tested</h2>
   <p class="sub" data-pt="22 títulos em que trabalhei como QA tester — 19 jogos mobile da EPRA Games (Android, com atenção a aparelhos mais fracos), ARIDA 1 e 2 e 2 de Julho. Testes manuais, de software, integração, regressão, progressão e funcionalidade; casos de teste e bug reports no JIRA e HacknPlan, em equipes ágeis. Toque numa capa para ver meu papel no jogo." data-en="22 titles I worked on as a QA tester — 19 EPRA Games mobile titles (Android, with care for lower-end devices), ARIDA 1 & 2 and 2 de Julho. Manual, software, integration, regression, progression and functional testing; test cases and bug reports in JIRA and HacknPlan, in agile teams. Tap a cover to see my role in the game.">22 titles I worked on as a QA tester — 19 EPRA Games mobile titles (Android, with care for lower-end devices), ARIDA 1 & 2 and 2 de Julho. Manual, software, integration, regression, progression and functional testing; test cases and bug reports in JIRA and HacknPlan, in agile teams. Tap a cover to see my role in the game.</p>
   <div class="qagallery" id="qaList"></div>
-</section>
-<section id="github">
-  <div class="mono">GitHub Pages</div>
-  <h2 data-pt="Levar isso pro seu GitHub" data-en="Take this to your GitHub">Levar isso pro seu GitHub</h2>
-  <p class="sub" data-pt="Dois jeitos de publicar, e os arquivos já saem prontos daqui: o site completo (GitHub Pages) e o README do seu perfil." data-en="Two ways to publish, with files ready to download here: the full site (GitHub Pages) and your profile README.">Dois jeitos de publicar, e os arquivos já saem prontos daqui: o site completo (GitHub Pages) e o README do seu perfil.</p>
-  <div class="kit reveal">
-    <div class="steps">
-      <div class="step"><b class="num">01</b><h4 data-pt="Baixe o site" data-en="Download the site">Baixe o site</h4><p data-pt="O botão abaixo gera um único index.html com tudo embutido (capas incluídas)." data-en="The button below generates a single index.html with everything embedded (covers included).">O botão abaixo gera um único index.html com tudo embutido (capas incluídas).</p></div>
-      <div class="step"><b class="num">02</b><h4 data-pt="Crie o repositório" data-en="Create the repo">Crie o repositório</h4><p><span data-pt="No GitHub, crie um repo público chamado" data-en="On GitHub, create a public repo named">No GitHub, crie um repo público chamado</span> <code>izalsdias.github.io</code> <span data-pt="e envie o" data-en="and upload the">e envie o</span> <code>index.html</code>.</p></div>
-      <div class="step"><b class="num">03</b><h4 data-pt="Ative o Pages" data-en="Enable Pages">Ative o Pages</h4><p><span data-pt="Em" data-en="Under">Em</span> <code>Settings → Pages</code>, <span data-pt="escolha a branch" data-en="pick branch">escolha a branch</span> <code>main</code>. <span data-pt="Em ~1 min seu site está no ar." data-en="In ~1 min your site is live.">Em ~1 min seu site está no ar.</span></p></div>
-      <div class="step"><b class="num">04</b><h4 data-pt="README do perfil" data-en="Profile README">README do perfil</h4><p><span data-pt="Crie um repo com o mesmo nome do seu usuário e cole o README abaixo — ele aparece na sua página do GitHub." data-en="Create a repo named exactly like your username and paste the README below — it shows on your GitHub profile.">Crie um repo com o mesmo nome do seu usuário e cole o README abaixo — ele aparece na sua página do GitHub.</span></p></div>
-    </div>
-    <div class="cta" style="margin:0 0 18px">
-      <button class="btn primary" id="dlSite" data-pt="⬇ Baixar index.html (site completo)" data-en="⬇ Download index.html (full site)">⬇ Baixar index.html (site completo)</button>
-      <button class="btn" id="dlReadme" data-pt="⬇ Baixar README.md do perfil" data-en="⬇ Download profile README.md">⬇ Baixar README.md do perfil</button>
-      <button class="btn" id="copyReadme" data-pt="Copiar README" data-en="Copy README">Copiar README</button>
-    </div>
-    <pre id="readmePreview"></pre>
-    <p class="note" data-pt="Dica: troque as capas baixadas do Notion pelas originais em alta resolução quando puder — é só substituir as imagens no arquivo ou me pedir uma nova versão com os arquivos que você enviar." data-en="Tip: swap the Notion-extracted covers for the original high-res ones when you can — just replace the images in the file, or ask me for a new version with files you send.">Dica: troque as capas baixadas do Notion pelas originais em alta resolução quando puder — é só substituir as imagens no arquivo ou me pedir uma nova versão com os arquivos que você enviar.</p>
-  </div>
 </section>
 </main>
 
@@ -416,68 +386,6 @@ function applyLang(){document.getElementById("langBtn").textContent=lang==="pt"?
   ri=0;ci=0;del=false;render();renderQa();
 }
 document.getElementById("langBtn").addEventListener("click",function(){lang=lang==="pt"?"en":"pt";applyLang()});
-/* README + downloads */
-var QA_COUNT=PROJECTS.filter(function(p){return p.cats.indexOf("qa")>-1}).length;
-var QA_TITLES=PROJECTS.filter(function(p){return p.cats.indexOf("qa")>-1}).map(function(p){return p.t}).join(" · ");
-var README=[
-"# Hi, I'm Isabela Dias 👋","",
-"**Game QA Tester + 2D/3D Artist → Tech Art** · UNEB graduate (State University of Bahia, Brazil)",
-"",
-"🟢 **Open to work** — Game QA, 2D/3D Art and Tech Art roles. Reach me on [LinkedIn](https://www.linkedin.com/in/isabela-lsdias/).",
-"",
-"- 🎮 Quase **4 anos** de QA em jogos e **1,8 anos** de modelagem 3D",
-"- **"+QA_COUNT+" jogos testados como QA** (19 mobile na EPRA Games + ARIDA 1, ARIDA 2 e 2 de Julho) · "+PROJECTS.length+" projetos no portfólio",
-"- QA manual e mobile, regression/integration/functional testing, casos de teste, bug reports & tracking (JIRA, HacknPlan), metodologia ágil",
-"- Ilustração, modelagem/escultura 3D, UI/UX, edição de imagem e vídeo",
-"- 💻 Um pouco de **C# na Unity** — de olho numa transição para **tech art**",
-"- 🗣️ Português (nativo) · Inglês (B1) · Espanhol (A2)","",
-"## Ferramentas","",
-"`GitHub` `Unity` `Unreal` `Blender` `Photoshop` `Clip Studio Paint` `Illustrator` `Substance Painter` `Trello` `Jira` `HacknPlan` `Miro` `ClickUp`","",
-"## 🧪 QA Tester — títulos testados","",QA_TITLES,"","## 🎯 Projetos em destaque","",
-"- **ARIDA 2: Rise of the Brave** — QA + 3D",
-"- **2 de Julho: Levante Invisíveis** — QA + 3D",
-"- **Ailu: The Temple of Circi (TCC)** — 3D",
-"- **Elementum: The Card Duels** · **De Volta pra Casa** · **Ailuridae** — jogos próprios (arte 2D/3D, lead, UI/UX)","",
-"## 🔗 Onde me encontrar","",
-"- ArtStation: https://ilsdias.artstation.com/",
-"- 🕹️ itch.io: https://ilsdias.itch.io/",
-"- 💼 LinkedIn: https://www.linkedin.com/in/isabela-lsdias/",
-"- 🌐 Portfólio: https://izalsdias.github.io",""
-].join("\n");
-document.getElementById("readmePreview").textContent=README;
-function download(name,content,type){
-  var a=document.createElement("a");
-  a.href=URL.createObjectURL(new Blob([content],{type:type||"text/plain;charset=utf-8"}));
-  a.download=name;document.body.appendChild(a);a.click();a.remove();
-  setTimeout(function(){URL.revokeObjectURL(a.href)},4000);
-}
-document.getElementById("dlReadme").addEventListener("click",function(){download("README.md",README,"text/markdown;charset=utf-8")});
-document.getElementById("copyReadme").addEventListener("click",function(){
-  var b=this;
-  navigator.clipboard.writeText(README).then(function(){b.textContent=lang==="pt"?"Copiado ✓":"Copied ✓";setTimeout(function(){b.textContent=b.dataset[lang]},1800)});
-});
-document.getElementById("dlSite").addEventListener("click",function(){
-  var b=this,old=b.textContent;b.textContent=lang==="pt"?"Gerando…":"Generating…";
-  var clone=document.documentElement.cloneNode(true);
-  var imgs=clone.querySelectorAll("img[src^='assets/']");
-  var jobs=[].map.call(imgs,function(im){
-    return fetch(im.getAttribute("src")).then(function(r){return r.blob()}).then(function(bl){
-      return new Promise(function(res){var fr=new FileReader();fr.onload=function(){im.src=fr.result;res()};fr.readAsDataURL(bl)});
-    }).catch(function(){});
-  });
-  /* also inline project covers referenced from JS data */
-  var uniq={};PROJECTS.forEach(function(p){if(p.img)uniq[p.img]=1});
-  Object.keys(uniq).forEach(function(src){
-    jobs.push(fetch(src).then(function(r){return r.blob()}).then(function(bl){
-      return new Promise(function(res){var fr=new FileReader();fr.onload=function(){
-        clone.querySelectorAll("script").forEach(function(s){s.textContent=s.textContent.split(src).join(fr.result)});res()};fr.readAsDataURL(bl)});
-    }).catch(function(){}));
-  });
-  Promise.all(jobs).then(function(){
-    download("index.html","<!doctype html>\n"+clone.outerHTML,"text/html;charset=utf-8");
-    b.textContent=old;
-  });
-});
 applyLang();
 addEventListener("scroll",function(){document.querySelector(".stickycta").classList.toggle("show",scrollY>700)},{passive:true});
 </script>
