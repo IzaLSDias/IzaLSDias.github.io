@@ -52,8 +52,8 @@ var PROJECTS=[
     img: "assets/elementum-the-card-duels.jpg",
     cats: ["own","3d"],
     tags: [["3D Modeling",""],["Art 2D","art"],["Shaders","code"]],
-    pt: "Protótipo de jogo de cartas e estratégia numa taverna de mundo fantástico: vença o torneio e ganhe um ano de cerveja grátis. Meu papel: modelagem 3D, arte 2D e shaders.",
-    en: "Prototype card and strategy game set in a fantasy-world tavern: win the tournament and earn a year of free beer. My role: 3D modeling, 2D art and shaders.",
+    pt: "Fui responsável por modelar a carta 3D, ajustar UVs e texturizar todos os assets, criar os shaders de dissolve de todos os elementos e implementar tudo na Unity. Também fiz as artes dos personagens, telas de tutorial, cursor customizado, arte e vídeo do easter egg, e ajudei a equipe na gestão e no processo na Unity.",
+    en: "I was responsible for modeling the 3D card, adjusting UVs and texturing all the assets, creating the dissolve shaders for all elements and implementing them in Unity. I also made the character game art, tutorial screens, custom cursor, easter egg art and video, and helped the team with management and the Unity process.",
     url: "https://costards2.itch.io/elementum-the-card-duels"
   },
   {
