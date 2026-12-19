@@ -8,6 +8,7 @@
 //  tags: pares ["Texto da tag", "estilo"] — estilo pode ser "" (padrao),
 //        "qa", "art" ou "code".
 //  pt/en: descricao em portugues e ingles.
+//  url: link da pagina original do projeto (itch, Steam, Play, YouTube).
 //  Nao esqueca a virgula depois de cada bloco } ,
 // ============================================================
 var PROJECTS=[
