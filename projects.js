@@ -34,8 +34,8 @@ var PROJECTS=[
     img: "assets/ailu-the-temple-of-circi-tcc.jpg",
     cats: ["own","3d"],
     tags: [["3D",""],["TCC","art"],["Programming","code"],["Shaders","code"]],
-    pt: "Projeto de TCC: um jogo estilizado com shader de blend de materiais, focado em comparar a performance com e sem LODs.",
-    en: "Final-degree (TCC) project: a stylized game with a blend-material shader, focused on comparing performance with and without LODs.",
+    pt: "Assets 3D de cenário e níveis de LOD para um jogo de fantasia estilizado, feitos para um projeto de TCC sobre a importância de LODs (level of detail) criados manualmente. Criei um shader que usa vertex paint para blend de texturas, o que torna impossível a geração automática de LODs. Também criei os assets de cenário (exceto o terreno) a partir de concept arts.",
+    en: "3D environment assets and LOD levels for a stylized fantasy game, made for a capstone project on the importance of manually created LODs (level of detail). I created a shader that uses vertex paint for texture blending, which makes automatic LOD generation impossible. I also created the environment assets (except the terrain) based on concept art.",
     url: "https://youtube.com/playlist?list=PLbGbdSXXwBIc"
   },
   {
