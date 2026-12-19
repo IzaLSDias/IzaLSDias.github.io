@@ -32,10 +32,10 @@ nav .links a:hover{color:#2a1703;background:var(--gold2)}
 .lang:hover{border-color:var(--gold);transform:translateY(-1px)}
 .hero{position:relative;padding:72px 0 66px;border-bottom:2px solid rgba(232,184,75,.18);overflow:hidden}
 .hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,217,122,.16) 1.6px,transparent 1.7px);background-size:22px 22px;-webkit-mask-image:radial-gradient(620px 420px at 88% 8%,#000,transparent 70%);mask-image:radial-gradient(620px 420px at 88% 8%,#000,transparent 70%);pointer-events:none}
-.hero:after{content:"✦";position:absolute;left:2%;bottom:-34px;font-size:130px;line-height:1;color:rgba(155,123,255,.16);pointer-events:none;transform:rotate(-14deg)}
+
 .hero .wrap{display:grid;grid-template-columns:1.02fr .98fr;gap:58px;align-items:center}
 .mono{font-family:var(--display);font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);display:inline-flex;align-items:center;gap:8px;background:rgba(155,123,255,.16);border:2px solid rgba(155,123,255,.4);border-radius:999px;padding:7px 15px}
-.mono:before{content:"✦";color:var(--coral2);letter-spacing:0}
+
 h1{font-family:var(--display);font-size:clamp(66px,9.5vw,118px);line-height:.94;letter-spacing:.005em;text-transform:uppercase;margin:20px 0 8px;font-weight:700;text-shadow:5px 5px 0 rgba(155,123,255,.35)}
 h1 .hl{background:linear-gradient(92deg,var(--gold2),var(--gold) 45%,var(--coral));-webkit-background-clip:text;background-clip:text;color:transparent}
 h1 .dias{color:#ffffff}
@@ -44,6 +44,7 @@ h1 .dias{color:#ffffff}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(201,59,30,.5)}70%{box-shadow:0 0 0 8px rgba(201,59,30,0)}100%{box-shadow:0 0 0 0 rgba(201,59,30,0)}}
 .headline{font-family:var(--display);font-size:clamp(25px,3.1vw,34px);font-weight:600;line-height:1.28;margin:26px 0 2px;max-width:26ch}
 .role{font-family:var(--display);font-weight:700;font-size:21px;letter-spacing:.04em;text-transform:uppercase;color:var(--coral2);min-height:1.4em;margin-top:14px}
+
 .role:before{content:"★ ";color:var(--gold)}
 .role .typed{color:var(--coral2)}
 .caret{display:none}
@@ -62,7 +63,7 @@ h1 .dias{color:#ffffff}
 .stat b{font-family:var(--display);font-size:40px;font-weight:700;display:block;color:var(--gold2);line-height:1}
 .stat span{color:var(--mut);font-size:12.5px;line-height:1.45;display:block;margin-top:7px;font-weight:600}
 .collage{display:grid;grid-template-columns:1fr 1fr;gap:18px;position:relative;padding:10px 4px}
-.collage:before{content:"✦";position:absolute;top:-16px;right:6px;z-index:3;width:58px;height:58px;display:grid;place-items:center;font-size:27px;color:#2a1703;background:linear-gradient(135deg,var(--gold2),var(--coral));border:3px solid #fff3da;border-radius:50%;box-shadow:0 8px 22px rgba(0,0,0,.45);transform:rotate(12deg)}
+
 .collage:after{content:"";position:absolute;left:-26px;bottom:-8px;width:170px;height:170px;border-radius:50%;background:radial-gradient(circle,rgba(155,123,255,.4),transparent 68%);pointer-events:none}
 .collage img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;display:block;border:3px solid #fff3da;border-radius:26px;box-shadow:0 24px 48px rgba(0,0,0,.5);transition:transform .35s ease}
 .collage img:first-child{grid-column:1/-1;aspect-ratio:11/6.4;transform:rotate(-1.6deg)}
@@ -164,7 +165,7 @@ dialog .mono:after{display:none}
 </head>
 <body>
 <nav><div class="wrap">
-  <span class="logo">Isabela Dias<b> ✦</b></span>
+  <span class="logo">Isabela Dias</span>
   <div class="links">
     <a href="#skills">Skills</a>
     <a href="#projetos" data-pt="Projetos" data-en="Projects">Projetos</a>
@@ -178,7 +179,7 @@ dialog .mono:after{display:none}
   <div>
     <div class="mono" data-pt="Olá, eu sou a" data-en="Hello, I'm">Hello, I'm</div>
     <h1><span class="hl">Isabela</span><br><span class="dias">Dias</span></h1>
-    <div class="avail"><span class="dot"></span><span data-pt="Aberta a oportunidades — QA de jogos · Arte 2D/3D · Tech Art" data-en="Open to work — Game QA · 2D/3D Art · Tech Art">Open to work — Game QA · 2D/3D Art · Tech Art</span></div>
+    <div class="avail"><span class="dot"></span><span data-pt="Aberta a oportunidades — QA de jogos · Arte 2D/3D" data-en="Open to work — Game QA · 2D/3D Art">Open to work — Game QA · 2D/3D Art</span></div>
     <p class="headline" data-pt="QA Tester de jogos + artista 2D/3D, a caminho de tech art." data-en="Game QA Tester + 2D/3D Artist, on the path to Tech Art.">Game QA Tester + 2D/3D Artist, on the path to Tech Art.</p>
     <div class="role"><span class="typed" id="typed"></span><span class="caret"></span></div>
     <p class="lead" data-pt="Formada em Game Development pela UNEB (Universidade do Estado da Bahia). Arte 2D, modelagem 3D e QA de jogos são meus três focos — e ainda programo um pouco de C# na Unity. Sempre aprimorando QA, arte 2D/3D, de olho numa transição para tech art."
