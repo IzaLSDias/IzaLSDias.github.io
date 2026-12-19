@@ -89,7 +89,8 @@ var PROJECTS=[
     cats: ["qa"],
     tags: [["QA","qa"],["Mobile",""],["EPRA Games",""]],
     pt: "QA mobile (Android) na EPRA Games: testes manuais, de regressão e funcionalidade, casos de teste e bug reports — com atenção a aparelhos mais fracos.",
-    en: "Mobile QA (Android) at EPRA Games: manual, regression and functional testing, test cases and bug reports — with care for lower-end devices."
+    en: "Mobile QA (Android) at EPRA Games: manual, regression and functional testing, test cases and bug reports — with care for lower-end devices.",
+    url: "https://play.google.com/store/apps/details?id=com.EPRAGames.DunkGuys"
   },
   {
     t: "Magic Combat Legacy",
@@ -97,7 +98,8 @@ var PROJECTS=[
     cats: ["qa"],
     tags: [["QA","qa"],["Mobile",""],["EPRA Games",""]],
     pt: "QA mobile (Android) na EPRA Games: testes manuais, de regressão e funcionalidade, casos de teste e bug reports — com atenção a aparelhos mais fracos.",
-    en: "Mobile QA (Android) at EPRA Games: manual, regression and functional testing, test cases and bug reports — with care for lower-end devices."
+    en: "Mobile QA (Android) at EPRA Games: manual, regression and functional testing, test cases and bug reports — with care for lower-end devices.",
+    url: "https://play.google.com/store/apps/details?id=com.EPRAGames.MagicCombatLegacy"
   },
   {
     t: "Motopet",
@@ -105,7 +107,8 @@ var PROJECTS=[
     cats: ["qa"],
     tags: [["QA","qa"],["Mobile",""],["EPRA Games",""]],
     pt: "QA mobile (Android) na EPRA Games: testes manuais, de regressão e funcionalidade, casos de teste e bug reports — com atenção a aparelhos mais fracos.",
-    en: "Mobile QA (Android) at EPRA Games: manual, regression and functional testing, test cases and bug reports — with care for lower-end devices."
+    en: "Mobile QA (Android) at EPRA Games: manual, regression and functional testing, test cases and bug reports — with care for lower-end devices.",
+    url: "https://play.google.com/store/apps/details?id=com.EPRAGames.MotoPet"
   },
   {
     t: "Bubble Tea",
@@ -122,7 +125,8 @@ var PROJECTS=[
     cats: ["qa"],
     tags: [["QA","qa"],["Mobile",""],["EPRA Games",""]],
     pt: "QA mobile (Android) na EPRA Games: testes manuais, de regressão e funcionalidade, casos de teste e bug reports — com atenção a aparelhos mais fracos.",
-    en: "Mobile QA (Android) at EPRA Games: manual, regression and functional testing, test cases and bug reports — with care for lower-end devices."
+    en: "Mobile QA (Android) at EPRA Games: manual, regression and functional testing, test cases and bug reports — with care for lower-end devices.",
+    url: "https://play.google.com/store/apps/details?id=com.EPRAGames.RamenChef"
   },
   {
     t: "Coffe Clicker",
@@ -130,7 +134,8 @@ var PROJECTS=[
     cats: ["qa"],
     tags: [["QA","qa"],["Mobile",""],["EPRA Games",""]],
     pt: "QA mobile (Android) na EPRA Games: testes manuais, de regressão e funcionalidade, casos de teste e bug reports — com atenção a aparelhos mais fracos.",
-    en: "Mobile QA (Android) at EPRA Games: manual, regression and functional testing, test cases and bug reports — with care for lower-end devices."
+    en: "Mobile QA (Android) at EPRA Games: manual, regression and functional testing, test cases and bug reports — with care for lower-end devices.",
+    url: "https://play.google.com/store/apps/details?id=com.EPRAGames.CoffeeClicker"
   },
   {
     t: "Cliff King",
@@ -148,7 +153,7 @@ var PROJECTS=[
     tags: [["QA","qa"],["Mobile",""],["EPRA Games",""]],
     pt: "QA mobile (Android) na EPRA Games: testes manuais, de regressão e funcionalidade, casos de teste e bug reports — com atenção a aparelhos mais fracos.",
     en: "Mobile QA (Android) at EPRA Games: manual, regression and functional testing, test cases and bug reports — with care for lower-end devices.",
-    url: "https://play.google.com/store/apps/details?id=com.EPRAGames.DungeonMerge"
+    url: "https://play.google.com/store/apps/details?id=com.EPRAGames.DungeonMerge3D"
   },
   {
     t: "Gun Race: Battle Royal",
@@ -157,7 +162,7 @@ var PROJECTS=[
     tags: [["QA","qa"],["Mobile",""],["EPRA Games",""]],
     pt: "QA mobile (Android) na EPRA Games: testes manuais, de regressão e funcionalidade, casos de teste e bug reports — com atenção a aparelhos mais fracos.",
     en: "Mobile QA (Android) at EPRA Games: manual, regression and functional testing, test cases and bug reports — with care for lower-end devices.",
-    url: "https://play.google.com/store/apps/details?id=com.EpraGames.GunRaceBattleRoyale"
+    url: "https://play.google.com/store/apps/details?id=com.EpraGames.GunRace"
   },
   {
     t: "The Mole",
@@ -166,7 +171,7 @@ var PROJECTS=[
     tags: [["QA","qa"],["Mobile",""],["EPRA Games",""]],
     pt: "QA mobile (Android) na EPRA Games: testes manuais, de regressão e funcionalidade, casos de teste e bug reports — com atenção a aparelhos mais fracos.",
     en: "Mobile QA (Android) at EPRA Games: manual, regression and functional testing, test cases and bug reports — with care for lower-end devices.",
-    url: "https://play.google.com/store/apps/details?id=com.EpraGames.TheMole"
+    url: "https://play.google.com/store/apps/details?id=com.EPRAGames.TheMole"
   },
   {
     t: "Plushie Hole",
@@ -175,7 +180,7 @@ var PROJECTS=[
     tags: [["QA","qa"],["Mobile",""],["EPRA Games",""]],
     pt: "QA mobile (Android) na EPRA Games: testes manuais, de regressão e funcionalidade, casos de teste e bug reports — com atenção a aparelhos mais fracos.",
     en: "Mobile QA (Android) at EPRA Games: manual, regression and functional testing, test cases and bug reports — with care for lower-end devices.",
-    url: "https://play.google.com/store/apps/details?id=com.EpraGames.PlushieHole"
+    url: "https://play.google.com/store/apps/details?id=com.EPRAGames.PlushieHole"
   },
   {
     t: "My mini drill",
@@ -184,7 +189,7 @@ var PROJECTS=[
     tags: [["QA","qa"],["Mobile",""],["EPRA Games",""]],
     pt: "QA mobile (Android) na EPRA Games: testes manuais, de regressão e funcionalidade, casos de teste e bug reports — com atenção a aparelhos mais fracos.",
     en: "Mobile QA (Android) at EPRA Games: manual, regression and functional testing, test cases and bug reports — with care for lower-end devices.",
-    url: "https://play.google.com/store/apps/details?id=com.EpraGames.MyMiniDrill"
+    url: "https://play.google.com/store/apps/details?id=com.EPRAGames.MyMiniDrill"
   },
   {
     t: "Eco Friend Tycoon",
@@ -193,7 +198,7 @@ var PROJECTS=[
     tags: [["QA","qa"],["Mobile",""],["EPRA Games",""]],
     pt: "QA mobile (Android) na EPRA Games: testes manuais, de regressão e funcionalidade, casos de teste e bug reports — com atenção a aparelhos mais fracos.",
     en: "Mobile QA (Android) at EPRA Games: manual, regression and functional testing, test cases and bug reports — with care for lower-end devices.",
-    url: "https://play.google.com/store/apps/details?id=com.EpraGames.EcoFriendTycoon"
+    url: "https://play.google.com/store/apps/details?id=com.EPRAGames.EcoFriendTycoon"
   },
   {
     t: "Mecha Champs Arena",
@@ -202,7 +207,7 @@ var PROJECTS=[
     tags: [["QA","qa"],["Mobile",""],["EPRA Games",""]],
     pt: "QA mobile (Android) na EPRA Games: testes manuais, de regressão e funcionalidade, casos de teste e bug reports — com atenção a aparelhos mais fracos.",
     en: "Mobile QA (Android) at EPRA Games: manual, regression and functional testing, test cases and bug reports — with care for lower-end devices.",
-    url: "https://play.google.com/store/apps/details?id=com.EpraGames.MechaChampsArena"
+    url: "https://play.google.com/store/apps/details?id=com.EPRAGames.MechaChampsArena"
   },
   {
     t: "Room Match 3D",
@@ -211,7 +216,7 @@ var PROJECTS=[
     tags: [["QA","qa"],["Mobile",""],["EPRA Games",""]],
     pt: "QA mobile (Android) na EPRA Games: testes manuais, de regressão e funcionalidade, casos de teste e bug reports — com atenção a aparelhos mais fracos.",
     en: "Mobile QA (Android) at EPRA Games: manual, regression and functional testing, test cases and bug reports — with care for lower-end devices.",
-    url: "https://play.google.com/store/apps/details?id=com.EpraGames.RoomMatch3D"
+    url: "https://play.google.com/store/apps/details?id=com.EPRAGames.RoomMatch3D"
   },
   {
     t: "Junker Mayhem",
@@ -220,7 +225,7 @@ var PROJECTS=[
     tags: [["QA","qa"],["Mobile",""],["EPRA Games",""]],
     pt: "QA mobile (Android) na EPRA Games: testes manuais, de regressão e funcionalidade, casos de teste e bug reports — com atenção a aparelhos mais fracos.",
     en: "Mobile QA (Android) at EPRA Games: manual, regression and functional testing, test cases and bug reports — with care for lower-end devices.",
-    url: "https://play.google.com/store/apps/details?id=com.EpraGames.JunkerMayhem"
+    url: "https://play.google.com/store/apps/details?id=com.EPRAGames.JunkerMayhem"
   },
   {
     t: "Dinner Rush",
@@ -229,7 +234,7 @@ var PROJECTS=[
     tags: [["QA","qa"],["Mobile",""],["EPRA Games",""]],
     pt: "QA mobile (Android) na EPRA Games: testes manuais, de regressão e funcionalidade, casos de teste e bug reports — com atenção a aparelhos mais fracos.",
     en: "Mobile QA (Android) at EPRA Games: manual, regression and functional testing, test cases and bug reports — with care for lower-end devices.",
-    url: "https://play.google.com/store/apps/details?id=com.EpraGames.DinnerRush"
+    url: "https://play.google.com/store/apps/details?id=com.EPRAGames.DinnerRush"
   },
   {
     t: "Blast Mining",
@@ -238,7 +243,7 @@ var PROJECTS=[
     tags: [["QA","qa"],["Mobile",""],["EPRA Games",""]],
     pt: "QA mobile (Android) na EPRA Games: testes manuais, de regressão e funcionalidade, casos de teste e bug reports — com atenção a aparelhos mais fracos.",
     en: "Mobile QA (Android) at EPRA Games: manual, regression and functional testing, test cases and bug reports — with care for lower-end devices.",
-    url: "https://play.google.com/store/apps/details?id=com.EpraGames.ExplosionArena"
+    url: "https://play.google.com/store/apps/details?id=com.EPRAGames.ExplosionArena"
   },
   {
     t: "Ailuridae",
