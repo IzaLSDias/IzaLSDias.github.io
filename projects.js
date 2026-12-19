@@ -35,7 +35,8 @@ var PROJECTS=[
     cats: ["own","3d"],
     tags: [["3D",""],["TCC","art"],["Programming","code"],["Shaders","code"]],
     pt: "Projeto de TCC: um jogo estilizado com shader de blend de materiais, focado em comparar a performance com e sem LODs.",
-    en: "Final-degree (TCC) project: a stylized game with a blend-material shader, focused on comparing performance with and without LODs."
+    en: "Final-degree (TCC) project: a stylized game with a blend-material shader, focused on comparing performance with and without LODs.",
+    url: "https://youtube.com/playlist?list=PLbGbdSXXwBIc"
   },
   {
     t: "De Volta pra Casa",
