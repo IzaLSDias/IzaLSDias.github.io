@@ -1,13 +1,13 @@
 # Isabela Dias — Portfólio 🎮
 
-Portfólio pessoal de **Isabela Lopes da Silva Dias**, artista 2D/3D e QA tester de jogos.
+Portfólio pessoal de **Isabela Lopes da Silva Dias**, artista 3D de props e QA tester de jogos.
 Versão dinâmica e interativa do portfólio originalmente publicado no Notion:
 https://isabelalsdias.notion.site/Isabela-Lopes-Da-Silva-Dias-50a6aeb18e534a64ae2cbb217e400207
 
 ## Sobre
 
 - 🎓 Formada pela UNEB (Universidade do Estado da Bahia)
-- 🎨 Artista 2D/3D — ilustração, modelagem e escultura 3D, UI/UX
+- 🎨 Artista 3D de Props — modelagem e escultura 3D, props de ambiente, LODs manuais
 - 🕹️ QA tester de jogos — quase 4 anos de experiência (testes manuais, casos de teste, bug reports e tracking)
 - 🧊 1,8 anos com modelagem 3D
 - 💻 Um pouco de C# em Unity — a caminho de tech art
