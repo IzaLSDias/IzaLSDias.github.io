@@ -28,8 +28,11 @@ nav .wrap{display:flex;align-items:center;gap:20px;padding-top:13px;padding-bott
 nav .links{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
 nav .links a{text-decoration:none;color:var(--mut);font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:9px 13px;border-radius:999px}
 nav .links a:hover{color:#2a1703;background:var(--gold2)}
-.lang{margin-left:8px;background:var(--panel2);color:var(--gold2);border:2px solid var(--line);border-radius:999px;padding:0 16px;cursor:pointer;font-size:12px;font-weight:800;letter-spacing:.12em;box-shadow:0 3px 0 rgba(0,0,0,.45)}
-.lang:hover{border-color:var(--gold);transform:translateY(-1px)}
+.langswitch{margin-left:8px;display:inline-flex;align-items:center;gap:2px;background:var(--panel2);border:2px solid var(--line);border-radius:999px;padding:3px;box-shadow:0 3px 0 rgba(0,0,0,.45)}
+.langswitch .globe{color:var(--gold2);font-size:14px;padding:0 4px 0 8px;line-height:1}
+.langswitch button{background:transparent;color:var(--mut);border:0;border-radius:999px;padding:6px 13px;cursor:pointer;font-size:12px;font-weight:800;letter-spacing:.1em;font-family:inherit;transition:background .15s,color .15s}
+.langswitch button:hover{color:var(--gold2)}
+.langswitch button.on{background:linear-gradient(120deg,var(--gold2),var(--coral));color:#2a1703;box-shadow:0 2px 0 rgba(0,0,0,.4)}
 .hero{position:relative;padding:72px 0 66px;border-bottom:2px solid rgba(232,184,75,.18);overflow:hidden}
 .hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,217,122,.16) 1.6px,transparent 1.7px);background-size:22px 22px;-webkit-mask-image:radial-gradient(620px 420px at 88% 8%,#000,transparent 70%);mask-image:radial-gradient(620px 420px at 88% 8%,#000,transparent 70%);pointer-events:none}
 
@@ -172,7 +175,7 @@ dialog .mono:after{display:none}
     <a href="#qa">QA Tester</a>
     <a href="#contato" data-pt="Contato" data-en="Contact">Contato</a>
   </div>
-  <button class="lang" id="langBtn" aria-label="Switch language">PT</button>
+  <div class="langswitch" role="group" aria-label="Language / Idioma"><span class="globe" aria-hidden="true">&#127760;</span><button type="button" id="langEn" aria-pressed="true">EN</button><button type="button" id="langPt" aria-pressed="false">PT</button></div>
 </div></nav>
 
 <!-- ===== HERO (inicio): nome, badge Open to work, headline, descricao, botoes, numeros e imagens hero-1/2/3 em assets/ ===== -->
@@ -355,13 +358,16 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){
 })},{threshold:.2});
 document.querySelectorAll(".reveal").forEach(function(el){io.observe(el)});
 /* language */
-function applyLang(){document.getElementById("langBtn").textContent=lang==="pt"?"EN":"PT";
+function applyLang(){var be=document.getElementById("langEn"),bp=document.getElementById("langPt");
+  be.classList.toggle("on",lang==="en");bp.classList.toggle("on",lang==="pt");
+  be.setAttribute("aria-pressed",lang==="en");bp.setAttribute("aria-pressed",lang==="pt");
   document.documentElement.lang=lang==="pt"?"pt-BR":"en";
   document.querySelectorAll("[data-pt]").forEach(function(el){el.textContent=el.dataset[lang]});
   var si=document.getElementById("search");si.placeholder=lang==="pt"?"Buscar projeto…":"Search projects…";si.setAttribute("aria-label",lang==="pt"?"Buscar projeto":"Search projects");
   ri=0;ci=0;del=false;render();renderQa();
 }
-document.getElementById("langBtn").addEventListener("click",function(){lang=lang==="pt"?"en":"pt";applyLang()});
+document.getElementById("langEn").addEventListener("click",function(){if(lang!=="en"){lang="en";applyLang()}});
+document.getElementById("langPt").addEventListener("click",function(){if(lang!=="pt"){lang="pt";applyLang()}});
 applyLang();
 addEventListener("scroll",function(){document.querySelector(".stickycta").classList.toggle("show",scrollY>700)},{passive:true});
 </script>
