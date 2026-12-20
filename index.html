@@ -29,7 +29,6 @@ nav .links{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
 nav .links a{text-decoration:none;color:var(--mut);font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:9px 13px;border-radius:999px}
 nav .links a:hover{color:#2a1703;background:var(--gold2)}
 .langswitch{margin-left:8px;display:inline-flex;align-items:center;gap:2px;background:var(--panel2);border:2px solid var(--line);border-radius:999px;padding:3px;box-shadow:0 3px 0 rgba(0,0,0,.45)}
-.langswitch .globe{color:var(--gold2);font-size:14px;padding:0 4px 0 8px;line-height:1}
 .langswitch button{background:transparent;color:var(--mut);border:0;border-radius:999px;padding:6px 13px;cursor:pointer;font-size:12px;font-weight:800;letter-spacing:.1em;font-family:inherit;transition:background .15s,color .15s}
 .langswitch button:hover{color:var(--gold2)}
 .langswitch button.on{background:linear-gradient(120deg,var(--gold2),var(--coral));color:#2a1703;box-shadow:0 2px 0 rgba(0,0,0,.4)}
@@ -175,7 +174,7 @@ dialog .mono:after{display:none}
     <a href="#qa">QA Tester</a>
     <a href="#contato" data-pt="Contato" data-en="Contact">Contato</a>
   </div>
-  <div class="langswitch" role="group" aria-label="Language / Idioma"><span class="globe" aria-hidden="true">&#127760;</span><button type="button" id="langEn" aria-pressed="true">EN</button><button type="button" id="langPt" aria-pressed="false">PT</button></div>
+  <div class="langswitch" role="group" aria-label="Language / Idioma"><button type="button" id="langEn" aria-pressed="true">EN</button><button type="button" id="langPt" aria-pressed="false">PT</button></div>
 </div></nav>
 
 <!-- ===== HERO (inicio): nome, badge Open to work, headline, descricao, botoes, numeros e imagens hero-1/2/3 em assets/ ===== -->
