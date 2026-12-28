@@ -26,8 +26,8 @@ var PROJECTS=[
     img: "assets/2-de-julho-levante-invisiveis.jpg",
     cats: ["qa","3d"],
     tags: [["QA","qa"],["3D",""],["Aoca Game Lab",""]],
-    pt: "Na Aoca Game Lab (ago/2024–mar/2026): QA e 3D num jogo Android sobre a independência da Bahia e suas heroínas invisibilizadas.",
-    en: "At Aoca Game Lab (Aug 2024–Mar 2026): QA and 3D on an Android game about Bahia's independence and its overlooked heroines.",
+    pt: "Na Aoca Game Lab (ago/2024–mar/2026): QA e 3D, incluindo LODs manuais, num jogo Android sobre a independência da Bahia e suas heroínas invisibilizadas.",
+    en: "At Aoca Game Lab (Aug 2024–Mar 2026): QA and 3D, including manual LODs, on an Android game about Bahia's independence and its overlooked heroines.",
     url: "https://play.google.com/store/apps/details?id=com.ComunidadesVirtuais.LevanteInvisiveis"
   },
   {
